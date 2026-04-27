@@ -1,0 +1,3 @@
+repository "My project/TAI XIU 1.0@1375888057348@cloud"
+  path "/"
+    smartbranch "/main/nhimokay"
