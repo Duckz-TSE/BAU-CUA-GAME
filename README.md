@@ -98,7 +98,7 @@ Roll the dice, bet on symbols, and climb through increasingly difficult money ta
 ## How to Run
 
 **Play in browser**  
-[itch.io link -- coming soon]
+https://itzduckz.itch.io/bau-cua-game
 
 **Run in Unity Editor**  
 1. Clone this repository  
@@ -142,10 +142,12 @@ Assets/
 
 ## Team
 
-Developed as a course project.
+Duck
+Nhism
 
 ---
 
 ## License
 
 This project is for educational purposes.
+
